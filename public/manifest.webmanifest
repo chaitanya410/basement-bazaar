@@ -1,0 +1,15 @@
+{
+  "name": "The Basements Social Forum",
+  "short_name": "TBSF",
+  "description": "A youth-run NGO in Wardha, Maharashtra, working for the education and welfare of underprivileged children.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#5596ae",
+  "theme_color": "#90cee6",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
