@@ -20,7 +20,9 @@ dist-ssr
 # Member data exported from the Google Form workbook. Contains personal
 # information (names, emails, phone numbers, dates of birth, blood groups)
 # of real volunteers — this repository is public. Keep it local.
-data/
+# Anchored to the repo root: an unanchored `data/` also ignored src/data/,
+# which the site imports, so CI builds failed.
+/data/
 
 # Editor directories and files
 .vscode/*
